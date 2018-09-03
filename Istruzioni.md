@@ -40,6 +40,8 @@ Questa sezione descrive nel dettaglio ciascuna delle impostazioni. Si noti che i
 
 **Immagini => Cache immagini** - Se selezionata, OnlyM memorizza nella cache le immagini utilizzate di recente (predefinito: attivato)
 
+**Immagini => Rotazione automatica** - Se selezionata, OnlyM ruota automaticamente le immagini in base a eventuali dati EXIF incorporati. I file immagini (salvati nella cartella multimedia) saranno in realtà modificati e i dati EXIF rimossi.
+
 **Video e audio => Motore di rendering** - Selezionare "Media Foundation" (predefinito) o "Ffmpeg". Media Foundation è meno dispendioso in termini di risorse ma Ffmpeg può riprodurre molti più tipi di file video senza dover installare codec aggiuntivi.
 
 **Video e audio => Mostra sottotitoli se disponibili** - Se selezionato, OnlyM visualizza i sottotitoli se sono stati trovati nel video. Puoi cambiare questa opzione anche mentre un video è in riproduzione.
