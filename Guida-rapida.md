@@ -14,7 +14,7 @@ Al primo avvio di OnlyM, andare in _Impostazioni_ -> _Schermo_ e selezionare il 
 
 ![Selezione monitor](images/SettingsMonitor.png)
 
-**Nota:** I nomi vengono riportati da Windows. Se, per esempio, il driver grafico o del monitor non è aggiornato oppure il monitor non si identifica potrebbe essere visualizzato _"Generic PnP monitor"_ oppure _"DISPLAY\<numero\>"_
+**Nota:** I nomi vengono ottenuti dai driver installati in Windows. Se non è presente un nome specifico o il driver grafico non è aggiornato potrebbe essere visualizzato _"Generic PnP monitor"_ oppure _"DISPLAY\<numero\>"_
 
 È possibile ripetere questa procedura in qualunque momento per cambiare o correggere l'uscita video.
 
@@ -22,6 +22,8 @@ Al primo avvio di OnlyM, andare in _Impostazioni_ -> _Schermo_ e selezionare il 
 In _Impostazioni_ -> _Schermo_ spuntare la casella _"Modalità compatibilità con JW Library"_. Notare che viene disattivato _"Sfondo sempre visibile"_.
 
 ![caselle di controllo](images/SettingsJWL.png)
+
+Si consiglia di impostare il colore nero come sfondo di Windows e, se altre applicazioni possono visualizzare elementi sulla stessa uscita video, ricordarsi di impostarle in modo che non disturbino.
 
 # 2. Visualizzazione di contenuti multimediali
 
@@ -44,7 +46,7 @@ Aprire la cartella usata dall'applicazione mediante l'apposito pulsante, quindi 
 
 ### Riordinare l'elenco
 
-OnlyM elenca i file in ordine alfabetico. Per riordinarli mettere un prefisso numerico nel nome del file (es. :`01 Immagine iniziale.jpg`). L'elenco sarà aggiornato automaticamente.
+OnlyM elenca i file in ordine alfanumerico. Per riordinarli mettere un prefisso numerico nel nome del file (es. :`01 Immagine iniziale.jpg`). L'elenco sarà aggiornato automaticamente.
 
 **Nota:** è possibile riprodurre qualunque elemento a prescindere dalla posizione nell'elenco.
 
