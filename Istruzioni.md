@@ -86,6 +86,14 @@ Il parametro "--nofolder" può essere specificato se desideri nascondere il puls
 
 l'opzione "/source=" può essere utilizzata per specificare la cartella multimediale (ignorando il valore nella pagina Impostazioni dell'applicazione).
 
+## Sincronia audio / video
+
+Se la riproduzione del video è in ritardo rispetto all'audio, potresti trarre beneficio dall'utilizzo di uno strumento per ritardare l'audio. L'utilità "Equalizer APO" può essere usata per aggiungere un ritardo configurabile e aiutare a sincronizzare audio e video. Vedi il seguente link:
+
+[https://equalizerapo.com/](https://equalizerapo.com/)
+
+Ciò è d'aiuto quando i problemi di sincronizzazione sono causati dalla pipeline dell'hardware.
+
 # Log
 
 OnlyM mantiene un registro (un semplice file di testo) di attività che può essere utile se si verificano dei problemi. Il registro è memorizzato nella cartella "Documents\OnlyM\Logs".
