@@ -14,7 +14,7 @@ Al primo avvio di OnlyM, andare in _Impostazioni_ -> _Schermo_ e selezionare il 
 
 ![Selezione monitor](images/SettingsMonitor.png)
 
-**Nota:** I nomi vengono ottenuti dai driver installati in Windows. Se non è presente un nome specifico o il driver grafico non è aggiornato potrebbe essere visualizzato _"Generic PnP monitor"_ oppure _"DISPLAY\<numero\>"_
+**Nota:** Se l'applicazione non riesce a ottenere un nome descrittivo del monitor potrebbe essere visualizzato _"Generic PnP monitor"_ oppure _"DISPLAY\<numero\>"_
 
 È possibile ripetere questa procedura in qualunque momento per cambiare o correggere l'uscita video.
 
@@ -68,7 +68,7 @@ Volendo si può usare un pulsante nell'interfaccia (da abilitare) per eliminarli
 
 # 3. Personalizzazione
 
-È possibile scegliere la cartella che OnlyM deve usare per i file, cambiare il tipo o la velocità della dissolvenza per le immagini, abilitare funzioni aggiuntive dalle impostazioni o bloccarne alcune.
+È possibile scegliere la cartella che OnlyM deve usare per i file, cambiare il tipo o la velocità della dissolvenza per le immagini, abilitare funzioni aggiuntive o bloccarne alcune.
 
 ![Cartella multimedia](images/SettingsFolder.png)
 
